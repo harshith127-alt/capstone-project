@@ -1,0 +1,13 @@
+# build output
+/mlx.exe
+/mlx
+
+# partial downloads from the tool itself
+*.part
+*.mlx.json
+
+# editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
